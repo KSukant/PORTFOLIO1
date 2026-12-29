@@ -1,0 +1,4 @@
+/* The table before the first 3D frame, and for browsers that cannot draw 3D. Same places, same sizes. */
+.lot{--ox:50%;--oy:50%}
+.lot:not(.ready),.cover .lot{container-type:size}
+/* no 3D at all: the words stand on their own */

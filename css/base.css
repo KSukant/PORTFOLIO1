@@ -1,0 +1,55 @@
+@font-face{font-family:"Mona Sans";src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@6.0.0/files/mona-sans-latin-standard-normal.woff2") format("woff2");font-weight:200 900;font-stretch:75% 125%;font-style:normal;font-display:swap}
+@font-face{font-family:"Mona Stand-in";src:local("Arial"),local("Liberation Sans"),local("Helvetica");font-weight:400 599;size-adjust:103%;ascent-override:95%;descent-override:24%;line-gap-override:0%}
+@font-face{font-family:"Mona Stand-in";src:local("Arial Bold"),local("Liberation Sans Bold"),local("Helvetica Bold");font-weight:600 900;size-adjust:102%;ascent-override:96%;descent-override:24%;line-gap-override:0%}
+:root{
+  --ink:#171615; --ink-2:#55503f; --table:#f3eee3; --mat:#e8e1d0; --paper:#ebe5d7; --white:#fffdf8; --line:#cfc6b1;
+  --cobalt:#3156d8; --cobalt-deep:#2444b4; --sky:#a9bcff; --red:#e94b35; --red-deep:#b52c18; --olive:#8a8d61; --navy:#151b2e; --navy-2:#222b48; --mist:#b9c1d6;
+  --side:clamp(20px,3.4vw,52px); --bar:0px; --wide:1344px;
+  --quick:140ms; --move:260ms; --ease:cubic-bezier(.2,.7,.2,1); --both:cubic-bezier(.65,0,.35,1);
+  --c:.7071; --s:.41084; --v:.81388; /* the three numbers of the model’s view: along, down and up */
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--table)}
+body{position:relative;margin:0;color:var(--ink);font:400 17px/1.55 "Mona Sans","Mona Stand-in",system-ui,sans-serif;font-stretch:100%;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+/* the cutting mat under everything */
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--table) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='164.2' height='95.4'%3E%3Cpath d='M0 0L164.2 95.4M0 95.4L164.2 0' stroke='%23b9ab88' stroke-opacity='.26' fill='none'/%3E%3C/svg%3E") 50% 0}
+#table{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+#table canvas{position:absolute;left:0;top:0}
+h1,h2,h3,h4,h5,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img,canvas,svg{display:block;max-width:100%}
+#table canvas{max-width:none}
+button{font:inherit;font-stretch:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1.5px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:3px}
+.dark :focus-visible{outline-color:var(--sky)}
+::selection{background:var(--cobalt);color:#fff}
+.skip{position:fixed;left:12px;top:-80px;z-index:60;background:var(--ink);color:#fff;padding:12px 18px;border-radius:6px}
+.skip:focus{top:10px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{max-width:calc(var(--wide) + 2*var(--side));margin-inline:auto;padding-inline:var(--side)}
+h2{font-weight:800;font-stretch:108%;font-size:clamp(35px,4.7vw,62px);line-height:1;letter-spacing:-.035em;text-wrap:balance}
+h3{font-weight:760;font-stretch:104%;font-size:clamp(24px,2.3vw,31px);line-height:1.12;letter-spacing:-.022em;text-wrap:balance}
+h4{font-weight:720;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.45;color:var(--ink-2);max-width:34em;text-wrap:pretty}
+p{text-wrap:pretty}
+.fine{font-size:15px;line-height:1.45;color:var(--ink-2)}
+/* words painted on the table. Script gives the box its real size; without it they simply stand upright */
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:680;font-size:16.5px;letter-spacing:-.006em;text-decoration:none;white-space:nowrap;transition:background-color var(--quick),color var(--quick),border-color var(--quick)}
+.btn.solid{background:var(--cobalt);color:#fff}
+.btn.solid:hover{background:var(--cobalt-deep)}
+.btn.line{border:1.5px solid currentColor}
+.btn.line:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn:active{transform:translateY(1px)}
+/* flags beside the models */
+.flags{position:absolute;inset:0;z-index:4;pointer-events:none}
+.flag{position:absolute;left:0;top:0;will-change:transform}
+.flag span{display:block;background:#fff;color:var(--ink);font-weight:660;font-size:14.5px;line-height:1.2;padding:6px 10px;border-radius:5px;white-space:nowrap;animation:flagin 200ms var(--ease) both;transform-origin:50% 100%}
+@keyframes flagin{from{transform:scale(.6);opacity:0}}
+.flag.yes span{background:var(--ink);color:#fff}
+.flag.bye{opacity:0;transition:opacity 180ms}
+.lot{position:relative;background-repeat:no-repeat;touch-action:pan-y}
+.lot.hot{cursor:pointer}

@@ -1,0 +1,52 @@
+/* where things stand on the table */
+main{position:relative;overflow-x:clip}
+.c-eros{--tone:#ee5640;--on:#0f0d0b}
+.c-hyper{--tone:#3156d8;--on:#fff}
+.c-ayur{--tone:#8f9266;--on:#0f0d0b}
+/* dark plates with the corners cut the way the model is cut */
+.dark .btn.line:hover{background:#fff;color:var(--navy);border-color:#fff}
+/* a folder with index tabs */
+.folder{position:relative;margin-top:clamp(34px,4vw,60px)}
+.tabbar{position:sticky;top:0;z-index:12;padding-top:8px;background:linear-gradient(var(--table) 78%,transparent)}
+.tabs{display:flex;align-items:flex-end;gap:5px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;padding-inline:clamp(10px,1.4vw,22px)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{position:relative;flex:none;min-height:48px;padding:0 clamp(15px,1.5vw,23px);border-radius:9px 9px 0 0;background:#e2d9c4;font-weight:680;font-size:clamp(16px,1.24vw,17.5px);letter-spacing:-.012em;color:var(--ink-2);white-space:nowrap;transition:color var(--quick),background-color var(--quick),min-height var(--move) var(--ease);outline-offset:-5px}
+.tabs button:hover{color:var(--ink);background:#d8ceb5}
+.tabs [aria-selected=true],.tabs [aria-selected=true]:hover{min-height:58px;background:var(--white);color:var(--ink)}
+.tabs button::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:9px 9px 0 0;background:var(--tone,var(--cobalt));transform:scaleX(0);transform-origin:0 50%;transition:transform 300ms var(--both)}
+.tabs [aria-selected=true]::before{transform:none}
+.pane{position:relative;background:var(--white);border-radius:4px;padding:clamp(26px,3.6vw,56px) clamp(18px,3.4vw,54px) clamp(30px,4vw,62px);box-shadow:0 9px 0 -4px #f7f1e2,0 10px 0 -4px #cdbf9f,0 18px 0 -8px #f1e9d6,0 19px 0 -8px #c7b896,0 40px 46px -30px rgba(74,53,16,.42)}
+.pane:focus{outline:none}
+.pane.come{animation:sheet 420ms var(--ease) both}
+@keyframes sheet{from{transform:translateY(26px) rotate(.35deg)}to{transform:none}}
+.pane > .bay{margin:0;padding:0;background:none;color:inherit;border-radius:0}
+.sys-map,.pane .playbox{background:#f1ebdd}
+.pane .chain{background:#f1ebdd}
+/* projects: islands */
+.case{padding:0 0 clamp(70px,8vw,120px)}
+.pane .viewer{border:0;border-radius:0;background:none;padding:0}
+.case .folder{margin-top:10px}
+/* the medal */
+/* the years */
+/* the last wall */
+.end{margin-left:auto;color:var(--ink-2)}
+.nojs{padding:20px var(--side)}
+@media (max-width:639px){
+  .folder{margin-inline:calc(-1*var(--side) + 6px)}
+  .tabs{gap:3px;padding-inline:8px}
+  .tabs button{padding:0 13px}
+  .end{margin-left:0}}
+@media (prefers-reduced-motion:reduce){
+  .pane.come{animation:none}}
+@media (max-width:639px){
+  .flag.soft,.flag.one{display:none}}
+.turnit{font:inherit;color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;padding:10px 2px;margin:-10px 0;background:none;border:0;cursor:pointer}
+.no-3d .turnit{pointer-events:none;text-decoration:none}
+.face .tip{color:var(--ink);max-width:none;text-align:center}
+.proofs li:not(.ok) path{stroke:#c9b98f}
+.pane .vctl{margin-inline:0;padding-inline:0;margin-bottom:0;border-radius:0}
+@media (min-width:640px) and (max-width:939px){
+  .vsteps button{font-size:13.2px;letter-spacing:-.015em}}
+@media (max-width:340px),(min-width:900px) and (max-width:939px){
+  .st{font-size:13.4px;letter-spacing:-.025em}}
+.btn:disabled{color:#665f47}

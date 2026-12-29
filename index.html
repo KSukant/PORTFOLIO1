@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sukant K developer portfolio</title>
+<meta name="description" content="Portfolio of Sukant K, AI and full-stack developer in Coimbatore: skills, internship at Rhodnet AI, projects EROS and AyurTrace, and SFM-GNN+ research.">
+<meta property="og:title" content="Sukant K, AI and full-stack developer">
+<meta property="og:description" content="Portfolio of Sukant K, AI and full-stack developer in Coimbatore: skills, internship at Rhodnet AI, projects EROS and AyurTrace, and SFM-GNN+ research.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f3eee3">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource-variable/mona-sans@6.0.0/files/mona-sans-latin-standard-normal.woff2">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cover.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/projects.css">
+<link rel="stylesheet" href="css/intern.css">
+<link rel="stylesheet" href="css/play.css">
+<link rel="stylesheet" href="css/case.css">
+<link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/rooms.css">
+<link rel="stylesheet" href="css/scenes.css">
+<link rel="stylesheet" href="css/res.css">
+<link rel="stylesheet" href="css/skills.css">
+<link rel="stylesheet" href="css/graph.css">
+<link rel="stylesheet" href="css/still.css">
+<script>document.documentElement.classList.add("tri")</script>
+</head>
+<body>
+<a class="skip" href="#interests">Skip to the content</a>
+<main>
+<section class="cover" id="top" aria-label="Sukant K">
+  <div class="d-top">
+  <div class="lot" data-world="cover">
+    <picture><source media="(max-width:639px)" srcset="img/desk-empty-s.webp"><img class="still" src="img/desk-empty.webp" alt="Sukant K in a navy suit, sitting behind a blue desk. Models of his projects stand in front of him." fetchpriority="high"></picture>
+    <noscript><picture><source media="(max-width:639px)" srcset="img/desk-full-s.webp"><img class="still" src="img/desk-full.webp" alt=""></picture></noscript>
+    <h1 class="vh">Sukant K</h1><p class="vh">AI and full-stack developer</p>
+    <nav class="spots" aria-label="Models on the desk">
+      <a href="#eros" data-piece="eros"><span class="vh">EROS, ambulance dispatch. Open the project</span></a>
+      <a href="#hypermart" data-piece="hyper"><span class="vh">HyperMart, online shop and warehouse. Open the project</span></a>
+      <a href="#achievements" data-piece="medal"><span class="vh">Third Prize, IBM Datathon. Go to achievements</span></a>
+      <a href="#ayurtrace" data-piece="ayur"><span class="vh">AyurTrace, herbs traced to their field. Open the project</span></a>
+      <a href="#research" data-piece="net"><span class="vh">Threat detection research. Go to research</span></a>
+    </nav>
+  </div>
+  <div class="corner a">
+    <p class="motto">Everything I have built, on one table.</p>
+    <p class="say">I study computer science in Coimbatore and work as an intern at Rhodnet AI. I build for the awkward cases: two people pressing the same button, a driver with no signal, a payment that never arrives.</p>
+    <p class="acts"><a class="btn solid" href="#projects">See my projects</a><a class="btn line" href="#contact">Email me</a></p>
+  </div>
+  <dl class="corner b facts">
+    <div><dt>Studying</dt><dd><b>B.E. Computer Science and Engineering</b><span>PSG Institute of Technology and Applied Research. <b>CGPA 8.10</b></span></dd></div>
+    <div><dt>Working</dt><dd><b>Rhodnet AI</b><span>Intern since September 2026</span></dd></div>
+    <div><dt>I speak</dt><dd class="hi"><button type="button" data-hi="வணக்கம்" lang="ta" aria-label="Tamil. Press for a greeting">Tamil</button><button type="button" data-hi="Hello" aria-label="English. Press for a greeting">English</button><button type="button" data-hi="നമസ്കാരം" lang="ml" aria-label="Malayalam. Press for a greeting">Malayalam</button></dd></div>
+    <div><dt>Find me</dt><dd><a href="https://github.com/KSukant" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/sukant-k" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/SukantK/" target="_blank" rel="noopener">LeetCode</a></dd></div>
+  </dl>
+  <nav class="corner c" aria-label="Sections"><ul class="toc"><li><a href="#interests">Interests</a></li><li><a href="#skills">Technical skills</a></li><li><a href="#internship">Internship</a></li><li><a href="#projects">Projects</a></li><li><a href="#research">Research</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#roles">Roles</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <p class="corner d tip">Touch a model to open it.</p>
+  </div>
+
+  <div class="d-low" id="interests" role="region" aria-labelledby="t-interests">
+    <div class="d-about">
+      <h2 id="t-interests"><img src="img/interests.webp" alt="Interests" width="890" height="220"></h2>
+      <p class="lead2"><span class="w3">The same desk has five drawers. Press one to open it. Each holds something I keep coming back to, and where I have used it.</span><span class="n3">Five things I keep coming back to, and where I have used them.</span></p>
+      <ol class="pulls">
+        <li class="on" style="--tone:#f07a62"><h3><button type="button" aria-expanded="true" aria-controls="pull-1">Systems that stay correct</button></h3>
+          <div class="d-more" id="pull-1"><p>One item is left and two people press “Buy” at the same moment. One of them gets it. The other is told straight away.</p>
+          <ul><li><a href="#hyper-lld">HyperMart</a> locks the stock row first, so the second buyer has to wait.</li><li><a href="#eros-lld">EROS</a> loses no tap and counts none twice.</li></ul></div></li>
+        <li style="--tone:#cfdaf8"><h3><button type="button" aria-expanded="false" aria-controls="pull-2">AI that can show its reasons</button></h3>
+          <div class="d-more" id="pull-2"><p>Every sentence of an answer should lead back to a line in its source. One that finds no line has to go.</p>
+          <ul><li><a href="#work-bots">Chatbot tests</a> at Rhodnet AI check exactly that.</li><li><a href="#research">Threat detection</a> names the values that caused its alarm.</li></ul></div></li>
+        <li style="--tone:#7f93d6"><h3><button type="button" aria-expanded="false" aria-controls="pull-3">Security, and the odd one out</button></h3>
+          <div class="d-more" id="pull-3"><p>In a slow, quiet attack every step looks normal alone. What gives it away is the one thing that moves out of step.</p>
+          <ul><li><a href="#research">SFM-GNN+</a>, my team’s research, looks for exactly these attacks.</li><li><a href="#achievements">Cybersecurity certificate</a> from NIT Trichy and REMARK Skill.</li></ul></div></li>
+        <li style="--tone:#b9bd8b"><h3><button type="button" aria-expanded="false" aria-controls="pull-4">Motion that explains something</button></h3>
+          <div class="d-more" id="pull-4"><p>Each movement should show what caused it and what comes next. The rest of the screen can stay still.</p>
+          <ul><li><a href="#work-ui">Wedding invitation</a>: it opens one stage at a time.</li><li><a href="#eros-screens">EROS</a>: follow one emergency call, screen by screen.</li></ul></div></li>
+        <li style="--tone:#f7d06a"><h3><button type="button" aria-expanded="false" aria-controls="pull-5">Building against the clock</button></h3>
+          <div class="d-more" id="pull-5"><p>A hackathon asks one question all night: what has to work by morning?</p>
+          <ul><li><a href="#achievements">IBM Datathon, Chennai Region</a>: Third Prize.</li><li><a href="#achievements">ITECH SUMMIT, YUKTAAH 2026</a>: finalist.</li></ul></div></li>
+      </ol>
+      <p class="d-reel"><button type="button" class="d-hold" hidden>Pause</button><button type="button" class="d-again" hidden>Play this drawer again</button></p>
+    </div>
+    <div class="d-bay" role="img" aria-label="Five labelled drawers in the front of the desk. The open one shows a small moving scene about that interest."></div>
+  </div>
+</section>
+
+
+<section class="room skills" id="skills" aria-labelledby="t-skills">
+  <div class="rw-map">
+    <div class="stage" data-world="rail">
+      <h2 id="t-skills">Technical skills</h2>
+      <div class="rw-nav"><button type="button" class="rw-home">Whole map</button><button type="button" class="rw-prev" aria-label="Previous station"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="rw-next" aria-label="Next station"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="rw-pass" aria-live="polite"><h3></h3><p></p><p class="rw-go"></p></div>
+    <div class="rw-bar"><div class="wrap">
+      <div role="group" aria-label="Ride with a train"><span aria-hidden="true">Ride with</span><button type="button" data-line="in" style="--c:#3f68f0">Internship</button><button type="button" data-line="er" style="--c:#e94b35">EROS</button><button type="button" data-line="ay" style="--c:#2f8a4e">AyurTrace</button><button type="button" data-line="re" style="--c:#fff">Research</button><button type="button" data-line="le" style="--c:#f7c645">LeetCode</button></div>
+      <div role="group" aria-label="I am looking for"><span aria-hidden="true">Looking for</span><button type="button" data-need="full">Full stack</button><button type="button" data-need="back">Backend</button><button type="button" data-need="front">Frontend</button><button type="button" data-need="ai">AI</button></div>
+    </div></div>
+  </div>
+  <div class="rw-list"><div class="wrap"><section><h3>Languages</h3><ul><li data-id="py" data-to="hyper res leet"><b>Python</b><span>The HyperMart backend is written in it, with 100 automated tests. So is the model code of the research team.</span></li><li data-id="ts" data-to="eros hyper"><b>TypeScript</b><span>About 14,000 lines in EROS, in strict mode, and every HyperMart screen.</span></li><li data-id="cpp" data-to="leet"><b>C++</b><span>LeetCode practice, mostly arrays, strings and two pointers.</span></li><li data-id="c" data-to="leet"><b>C</b><span>LeetCode practice.</span></li><li data-id="java" data-to="none"><b>Java</b><span>Learned. I have not used it in a finished project yet.</span></li></ul></section><section><h3>Frontend</h3><ul><li data-id="react" data-to="eros hyper ayur"><b>React</b><span>Five portals in EROS and seven workspaces in HyperMart.</span></li><li data-id="tail" data-to="eros hyper ayur" data-short="Tailwind"><b>Tailwind CSS</b><span>All screens in EROS and HyperMart, from phone to desktop.</span></li><li data-id="html" data-to="eros hyper" data-short="HTML"><b>HTML and CSS</b><span>Layouts that work from a phone to a control room screen.</span></li></ul></section><section><h3>Backend and data</h3><ul><li data-id="fast" data-to="hyper"><b>FastAPI</b><span>Checks the request, then the permission, then the business rule.</span></li><li data-id="pg" data-to="hyper ayur"><b>PostgreSQL</b><span>Orders, stock and money in HyperMart.</span></li><li data-id="redis" data-to="hyper"><b>Redis</b><span>A timed worker releases stock when a payment never arrives.</span></li><li data-id="node" data-to="eros ayur" data-short="Node.js"><b>Node.js and Express</b><span>The server of the first EROS version, and the AyurTrace server. Both were team projects.</span></li><li data-id="mysql" data-to="eros"><b>MySQL</b><span>The database of the first EROS version, built with Vishwa Priyan.</span></li><li data-id="sock" data-to="eros"><b>Socket.IO</b><span>Live updates between four portals in the first EROS version.</span></li><li data-id="mongo" data-to="none"><b>MongoDB</b><span>Learned. I have not used it in a finished project yet.</span></li></ul></section><section><h3>AI</h3><ul><li data-id="chat" data-to="rhod" data-short="Chatbots"><b>Testing AI chatbots</b><span>I check answers against the source, odd questions, memory, and write reports that someone can act on.</span></li><li data-id="gnn" data-to="res" data-short="Graph networks"><b>Graph neural networks</b><span>The core of the threat detection research. The team’s model is written in PyTorch.</span></li></ul></section><section><h3>Computer science</h3><ul><li data-id="dsa" data-to="eros leet" data-short="DSA"><b>Data structures and algorithms</b><span>EROS matches every waiting caller with an ambulance at once, using the Hungarian method.</span></li><li data-id="os" data-to="eros" data-short="OS"><b>Operating systems</b><span>A lock keeps exactly one browser tab in charge of the EROS engine.</span></li><li data-id="dbs" data-to="hyper" data-short="Databases"><b>Database systems</b><span>Row locks and transactions, so the last item is sold only once.</span></li><li data-id="oop" data-to="hyper" data-short="OOP"><b>Object-oriented programming</b><span>The data models of the HyperMart backend are Python classes.</span></li></ul></section><section><h3>Tools</h3><ul><li data-id="git" data-to="eros hyper ayur res" data-short="Git"><b>Git and GitHub</b><span>Every project here is kept in Git, and the code is public on GitHub, except company work.</span></li></ul></section></div></div>
+</section>
+
+<section class="room day intern" id="internship" aria-labelledby="t-intern">
+  <div class="wrap lobby two">
+    <h2 class="sign" id="t-intern"><img src="img/t-intern.webp" alt="Internship" width="839" height="170"></h2>
+    <p class="lead"><b>AI and Full Stack Development intern at Rhodnet AI, Coimbatore, since September 2026.</b> My field is online shopping. I look for what is missing, design a fix and build it.</p>
+  </div>
+  <div class="stage popup" data-world="book"></div>
+  <div class="console bk-con"><div class="wrap">
+    <div class="bk-nav" role="group" aria-label="Turn the pages of the book"><button type="button" class="turn" data-by="-1" aria-label="One month back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><span class="tabs"><button type="button" data-m="1">September</button><button type="button" data-m="2">October</button><button type="button" data-m="3">November</button><button type="button" data-m="4">December</button></span><button type="button" class="turn" data-by="1" aria-label="One month on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button><button type="button" class="hold" hidden>Pause</button></div>
+    <ol class="months" aria-label="What I worked on, month by month">
+      <li data-days="28 30"><h3>September</h3><p>I join. My first practice sites: a shopping cart, a gym and a small shop.</p><p class="mdo">Touch the cart, the shop or the barbell.</p></li>
+      <li data-days="29 30 31"><h3>October</h3><p>I look for problems in online shopping and test chatbots. HyperMart starts.</p><p class="mdo">Touch the robot, the phone or the building site.</p><p class="go"><a class="btn line" href="#work-bots">Test a chatbot yourself</a></p></li>
+      <li data-days="3 7 9"><h3>November</h3><p>A wedding invitation, made for phones first.</p><p class="mdo">Touch the envelope, the phone or the flowers.</p><p class="go"><a class="btn line" href="#work-ui">Open the invitation</a></p></li>
+      <li data-days="14 15 16 17 18 19"><h3>December</h3><p>HyperMart gets its staff workspaces, its backend and 100 automated tests.</p><p class="mdo">Touch the shop, the test board, the database or the van.</p><p class="go"><a class="btn line" href="#hypermart">Go to HyperMart</a></p></li>
+    </ol>
+  </div></div>
+<article class="case c-hyper" id="hypermart" aria-labelledby="t-hyper">
+    <header class="stage" data-world="hyper"><h3 id="t-hyper">HyperMart</h3></header>
+    <div class="console"><div class="wrap"><div class="co-say" data-name="HyperMart"><p class="sum">A shop page is the easy part. HyperMart also runs the stock, the warehouse, the delivery and the refunds.</p><p class="mdo">Press a product to buy it. The headphones are the last pair.</p>
+          <div class="mctl"><div class="seg" role="group" aria-label="The payment"><button type="button" data-pay="yes" aria-pressed="true">Payment arrives</button><button type="button" data-pay="no" aria-pressed="false">It never arrives</button></div></div>
+          <div class="mpick" role="group" aria-label="Buy a product"><button type="button" data-pick="tomato">Tomatoes</button><button type="button" data-pick="shirt">Shirt</button><button type="button" data-pick="cream">Face cream</button><button type="button" data-pick="phones">Headphones</button></div></div>
+        <dl class="mboard" aria-live="polite"></dl></div></div>
+    <div class="tray"><div class="wrap"><div class="tabbed folder" data-title="HyperMart">
+      <section class="pane" data-name="Overview" id="hyper-overview">
+        <div class="ov">
+          <div class="ovp"><h4>The problem</h4><p>In a 2023 survey across 297 Indian districts, about 73% of people who buy fruit and vegetables online complained of low quality, and 51% of difficult returns. A nicer shop page does not fix that. The work behind it does.</p><p class="fine"><a href="https://www.deccanchronicle.com/business/in-other-news/231123/survey-local-markets-preferred-for-produce-as-discounts-decline-on-e.html" target="_blank" rel="noopener">LocalCircles survey, in Deccan Chronicle</a></p></div><div class="ovs"><h4>Size of the work</h4><ul class="size"><li><b>71</b>database tables</li><li><b>204</b>API endpoints</li><li><b>23</b>order states</li><li><b>100</b>automated backend tests</li></ul></div>
+          
+        </div>
+        <h4 class="oh">Uses</h4>
+        <ul class="users"><li><b>Shopper</b>Picks a grade, says what to do if an item is missing, follows the order.</li><li><b>Operations and warehouse</b>Release, pick, weigh, pack and check. Each person sees only their own task.</li><li><b>Delivery partner</b>Closes an order only with the shopper’s four-digit code.</li><li><b>Support and finance</b>Handle returns and complaints. Only finance can release a refund.</li></ul>
+        <h4 class="oh">Impact</h4>
+        <table class="impact"><thead><tr><th scope="col">Moment</th><th scope="col">The simple way</th><th scope="col">With HyperMart</th></tr></thead><tbody>
+          <tr><th scope="row">Fresh food</th><td>One price, good or bad</td><td>Three grades: B costs 10% less, C costs 25% less</td></tr>
+          <tr><th scope="row">A lighter bag</th><td>You pay for what you ordered</td><td>You pay for what is in the bag. More than 10% off, and it is picked again</td></tr>
+          <tr><th scope="row">The last item</th><td>Two people pay for it</td><td>One gets it, the other is told before paying</td></tr>
+          <tr><th scope="row">A lost payment</th><td>The item stays blocked</td><td>Back on the shelf after 15 minutes, by itself</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="Four fixes" id="work-shop"><article class="bay build" aria-labelledby="b-build">
+      <header><h3 id="b-build">Four things online shops get wrong, and my fix</h3><p>Choose a problem, then play with the rule I wrote for it.</p></header>
+      <div class="probs" role="group" aria-label="Choose a problem"></div>
+      <div class="chain">
+        <section class="lk"><h4>The problem</h4><p class="ptext"></p></section>
+        <section class="lk"><h4>The rule. Try it</h4><div class="toy"></div></section>
+        <section class="lk"><h4>The screen</h4><button type="button" class="shot" aria-label="See this screen larger"><img class="real" alt="" width="724" height="928"><span class="plus" aria-hidden="true"></span></button><p class="fine">A real screen from the app.</p></section>
+        <section class="lk"><h4>The test</h4><ul class="proofs"></ul><p class="fine file"></p></section>
+      </div>
+    </article></section>
+      <section class="pane" data-name="Screens" id="hyper-screens"><section class="viewer" id="v-hyper" aria-label="HyperMart, one order step by step"></section></section>
+      <section class="pane" data-name="Tech stack" id="hyper-stack">
+        <table class="stack"><thead><tr><th scope="col">Tool</th><th scope="col">Its job here</th><th scope="col">Why this one</th></tr></thead>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Screens</th></tr>
+          <tr><th scope="row">React 19, TypeScript</th><td>The shop and seven staff workspaces</td><td>Shop and staff share the same parts</td></tr>
+          <tr><th scope="row">Zustand</th><td>Cart, sign-in, staff data</td><td>One small store, easy to test</td></tr>
+          <tr><th scope="row">Tailwind CSS, Framer Motion</th><td>Layout and movement</td><td>Same look in the shop and the warehouse</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Server</th></tr>
+          <tr><th scope="row">Python, FastAPI, Pydantic</th><td>204 endpoints in 29 groups</td><td>Checks each request by its type and writes the API pages itself</td></tr>
+          <tr><th scope="row">SQLAlchemy 2, asyncpg, Alembic</th><td>Database access and changes to its tables</td><td>Row locks from Python, and every table change is a file</td></tr>
+          <tr><th scope="row">ARQ worker</th><td>Ten timed jobs: unpaid orders, messages, refunds, low stock</td><td>Slow work never holds up a shopper</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Data and quality</th></tr>
+          <tr><th scope="row">PostgreSQL 16</th><td>Orders, stock and money</td><td>Transactions and row locks: all of an order is saved, or none of it</td></tr>
+          <tr><th scope="row">Redis 7</th><td>Sessions, request limits, live events, job queue</td><td>Fast, and safe to lose. The truth stays in PostgreSQL</td></tr>
+          <tr><th scope="row">pytest, Docker Compose</th><td>100 tests, database and Redis in containers</td><td>Tests run against a real PostgreSQL</td></tr></tbody></table>
+      </section>
+      <section class="pane blue" data-name="High-level design" id="hyper-hld"><div class="sys" data-sys="hyper"></div></section>
+      <section class="pane graph" data-name="Low-level design" id="hyper-lld">
+        <h4 class="oh">The records, while something happens</h4>
+        <div class="recs" data-recs="hyper"></div>
+        <section class="playbox drive" id="p-drive" aria-labelledby="t-drive">
+          <div class="dr-head"><h4 id="t-drive">The order table: 19 of its 23 states</h4><p class="pb-lead">An order may only move along this table. Press any state and see if it lets you. Try to go straight to Delivered.</p></div>
+          <div class="dr-map"></div>
+        </section>
+        <div class="codex"><div><h4>How the last item is sold once</h4><p>The row is locked first and read after. The second buyer waits for the lock, then reads the new number and is refused.</p><p>Rows are always locked in the same order, so two orders with the same products cannot block each other forever.</p></div>
+<pre tabindex="0" aria-label="Code from HyperMart, inventory_service.py"><code>locked_rows = (await db.scalars(
+    select(StockLevel)
+    .where(StockLevel.sku_id.in_(sku_ids),
+           StockLevel.warehouse_code == warehouse_code)
+    .order_by(StockLevel.sku_id)
+    .with_for_update()
+)).all()
+
+if st is None or avail &lt; qty:
+    raise AppError(code="OUT_OF_STOCK",
+                   http_status=409)
+st.reserved += qty</code></pre></div>
+        <h4 class="oh">The main requests</h4>
+        <table class="api"><thead><tr><th scope="col">Request</th><th scope="col">Who</th><th scope="col">The rule it must keep</th></tr></thead><tbody>
+          <tr><th scope="row">POST /checkout</th><td>Shopper</td><td>Needs an Idempotency-Key, so pressing Pay twice makes one order</td></tr>
+          <tr><th scope="row">POST /operations/:order/release</th><td>Operations</td><td>Only a confirmed order can go to the warehouse</td></tr>
+          <tr><th scope="row">POST /fulfilment/picking/:task/weight</th><td>Picker, own task</td><td>More than 10% away from the ordered weight is refused with 422</td></tr>
+          <tr><th scope="row">POST /delivery/:job/complete</th><td>Delivery partner</td><td>Needs the shopper’s code. Five wrong tries lock it</td></tr>
+          <tr><th scope="row">POST /refunds/:refund/release</th><td>Finance manager</td><td>All refunds together can never be more than what was paid</td></tr>
+          <tr><th scope="row">GET /events/customer</th><td>Shopper</td><td>Live updates, only for the shopper’s own orders</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="Decisions" id="hyper-decisions">
+        <table class="picksheet">
+          <thead><tr><th scope="col">Question</th><th scope="col">Choice</th><th scope="col">Cost</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Two people buy the last one</th><td>Lock the row in the database first, then look at the stock</td><td>Shoppers wait a moment on popular items</td></tr>
+            <tr><th scope="row">The price changes tomorrow</th><td>Copy the price onto the order</td><td>The same fact is stored twice</td></tr>
+            <tr><th scope="row">Who may give money back?</th><td>Only the finance manager, not even an administrator</td><td>Refunds wait when that person is away</td></tr>
+            <tr><th scope="row">Send the message while saving the order?</th><td>Save the message with the order, let the worker send it</td><td>It can arrive some seconds later</td></tr>
+          </tbody>
+        </table>
+        <div class="notes duo2">
+          <div><h4>Not finished yet</h4><p>Online payment, text messages and email are stand-ins for now. Final testing and launch are still ahead.</p></div>
+          <div><h4>If it grows</h4><p>One warehouse in Coimbatore today. Orders, stock and bins already carry a warehouse code, so a second one does not need new tables.</p></div>
+        </div>
+      </section>
+      <dl class="tb"><div><dt>Kind</dt><dd>Internship work at Rhodnet AI</dd></div><div><dt>My part</dt><dd>The frontend, the backend and the database</dd></div><div><dt>State</dt><dd>Built and tested, not launched yet</dd></div><div><dt>Code</dt><dd><a href="https://github.com/KSukant/Hyper_Mart" target="_blank" rel="noopener">See the code on GitHub</a></dd></div></dl>
+    </div></div></div>
+  </article>
+<article class="case c-bots" id="work-bots" tabindex="-1" aria-labelledby="b-judge">
+  <div class="shophead"><div class="wrap lobby two"><h3 id="b-judge">I test AI chatbots before a customer meets them</h3><p class="lead">Now you are the tester. This bot works for a made-up lamp shop. Read its answer, compare it with what the bot was given, and decide.</p></div></div>
+  <div class="bay judge"><div class="jb">
+    <div class="stage shop" data-world="lamp"></div>
+    <div class="console"><div class="wrap">
+      <div class="src"><h4>What the bot was given</h4><ul></ul></div>
+      <div class="chat"><div class="talk" aria-live="polite"></div><div class="turnbox"><h4 class="q"></h4><div class="calls"></div></div></div>
+      <div class="rep"><h4>The report</h4><ol class="found"></ol><p class="fine none">Every mistake you catch is written down here, exactly enough for someone to fix it.</p></div>
+    </div></div>
+    <svg class="wire" aria-hidden="true"><path/></svg>
+  </div></div>
+</article>
+<article class="case c-fest" id="work-ui" tabindex="-1" aria-labelledby="b-move">
+  <div class="fest" aria-hidden="true"><i class="toran"></i><i class="soil"></i></div>
+  <div class="wrap"><div class="bay move">
+      <div class="why5">
+        <h3 id="b-move">I build interfaces where movement has a reason</h3>
+        <p>I built a wedding invitation that opens on the guest’s phone. This is a small re-creation with invented details. Open it.</p>
+        <ol></ol>
+      </div>
+      <div class="gate"><div class="phone"><div class="face" aria-live="off"></div></div></div>
+  </div></div>
+</article>
+</section>
+
+<section class="room day projects" id="projects" aria-labelledby="t-projects">
+  <div class="wrap lobby short"><h2 class="sign" id="t-projects"><img src="img/t-projects.webp" alt="Projects" width="680" height="169"></h2><p class="lead">Two systems, built outside my internship. Play with a model first. Then open its file to see everything behind it.</p></div>
+<article class="case c-eros" id="eros" aria-labelledby="t-eros">
+    <header class="stage" data-world="eros"><h3 id="t-eros">EROS</h3></header>
+    <div class="console"><div class="wrap"><div class="co-say" data-name="EROS"><p class="sum">An ambulance that arrives fast at a hospital with no free bed has not helped yet. EROS looks for both together.</p><p class="mdo">Press any street corner to call for help.</p>
+          <div class="mctl"><div class="seg" role="group" aria-label="Kind of emergency"><button type="button" data-kind="heart" aria-pressed="true">Heart</button><button type="button" data-kind="crash" aria-pressed="false">Crash</button><button type="button" data-kind="birth" aria-pressed="false">Birth</button></div><button type="button" class="btn line go">Call from a corner</button></div></div>
+        <dl class="mboard" aria-live="polite"></dl></div></div>
+    <div class="tray"><div class="wrap"><div class="tabbed folder" data-title="EROS">
+      <section class="pane" data-name="Overview" id="eros-overview">
+        <div class="ov">
+          <div class="ovp"><h4>The problem</h4><p>Finding an ambulance and finding a bed are often two separate jobs. In one New Delhi study of an emergency ward, 26 children had been sent on by other hospitals, and not one arrival had been announced.</p><p class="fine"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4548418/" target="_blank" rel="noopener">The study, 2013 data</a></p></div><div class="ovs"><h4>Size of the work</h4><ul class="size"><li><b>14,135</b>lines of TypeScript</li><li><b>4</b>portals and a family link</li><li><b>10</b>states in the life of a case</li><li><b>13</b>automated tests</li></ul></div>
+          
+        </div>
+        <h4 class="oh">Uses</h4>
+        <ul class="users"><li><b>Patient or family</b>One tap, no login. Sees who comes, when, and which gate to go to.</li><li><b>Driver</b>30 seconds to accept. Gets the road and reports how the patient is.</li><li><b>Hospital desk</b>Holds a bed, calls the doctor, sends the trolley.</li><li><b>Control room</b>Sees every case. Can overrule a choice, with a written reason.</li></ul>
+        <h4 class="oh">Impact</h4>
+        <table class="impact"><thead><tr><th scope="col">Moment</th><th scope="col">The simple way</th><th scope="col">With EROS</th></tr></thead><tbody>
+          <tr><th scope="row">Choosing</th><td>Nearest ambulance, nearest hospital</td><td>The nearest that can really help: on duty, right type, doctor there, bed free</td></tr>
+          <tr><th scope="row">Preparing</th><td>Starts at the hospital door</td><td>Starts while the ambulance is still driving</td></tr>
+          <tr><th scope="row">No answer</th><td>Someone has to notice</td><td>After 30 seconds the next best one is asked</td></tr>
+          <tr><th scope="row">Several callers</th><td>First come, first served</td><td>Matched together. In the project’s own test, the longest wait falls from 15 to 5 minutes</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="Screens" id="eros-screens"><section class="viewer" id="v-eros" aria-label="EROS, one emergency step by step"></section>
+        <div class="notes duo2"><div><h4>It always says why</h4><p>A nearer hospital is passed over only for a reason, and the reason is saved with the case.</p></div><img class="why" src="img/eros/why.webp" width="780" height="550" loading="lazy" alt="EROS explains its choice: Coastline Hospital has a heart doctor on duty and 3 ICU beds free, 4 minutes away. Harbour Clinic is nearer at 2 minutes but has no heart doctor on duty."></div>
+      </section>
+      <section class="pane" data-name="Tech stack" id="eros-stack">
+        <table class="stack"><thead><tr><th scope="col">Tool</th><th scope="col">Its job here</th><th scope="col">Why this one</th></tr></thead>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Screens</th></tr>
+          <tr><th scope="row">React 19, TypeScript</th><td>Four portals from one set of parts</td><td>A changed field breaks the build, not the emergency</td></tr>
+          <tr><th scope="row">TanStack Query</th><td>Keeps server answers fresh on every screen</td><td>A live event marks data as old, and it is fetched again</td></tr>
+          <tr><th scope="row">Zustand</th><td>Sign-in, notices, the driver’s waiting taps</td><td>Small, and ambulances can move without redrawing the page</td></tr>
+          <tr><th scope="row">Tailwind CSS, Motion</th><td>Layout and movement</td><td>One set of sizes from phone to control room</td></tr>
+          <tr><th scope="row">Canvas map</th><td>The city, the roads, the ambulances</td><td>No map key and no internet needed for the demo</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Contract and engine</th></tr>
+          <tr><th scope="row">Zod</th><td>One file describes every request and answer</td><td>A wrong answer is caught at the door, not on the screen</td></tr>
+          <tr><th scope="row">Web Locks, BroadcastChannel</th><td>One browser tab runs the engine, the others talk to it</td><td>Four portals share one city without a server</td></tr>
+          <tr><th scope="row">IndexedDB</th><td>Saves the whole state after each change</td><td>A closed tab or a reload loses nothing</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Quality and next</th></tr>
+          <tr><th scope="row">Vite, Vitest</th><td>Build and 13 tests</td><td>Choosing, offers, fake calls and lost signal are all tested</td></tr>
+          <tr><th scope="row">FastAPI, PostgreSQL, PostGIS</th><td>The planned server</td><td>Only a skeleton today. The contract is ready for it</td></tr></tbody></table>
+      </section>
+      <section class="pane blue" data-name="High-level design" id="eros-hld"><div class="sys" data-sys="eros"></div></section>
+      <section class="pane graph" data-name="Low-level design" id="eros-lld">
+        <h4 class="oh">The records, while something happens</h4>
+        <div class="recs" data-recs="eros"></div>
+        <h4 class="oh">The life of a case</h4>
+        <div class="life" data-life="eros"></div>
+        <section class="playbox city" id="p-city" aria-labelledby="t-city">
+          <div class="pb-side">
+            <h4 id="t-city">The algorithm: who gets which ambulance</h4>
+            <p class="pb-lead">Drag people and ambulances to other corners. The river can only be crossed at a bridge.</p>
+            <div class="seg" role="group" aria-label="How ambulances are chosen"><button type="button" aria-pressed="true" data-v="near">Nearest first</button><button type="button" aria-pressed="false" data-v="match">EROS match</button></div>
+            <div class="bars" aria-live="polite"></div>
+            <div class="pair"><button type="button" class="btn solid send">Send them</button><button type="button" class="btn line other">New emergency</button></div>
+            <p class="fine">These are the functions from EROS, running in your browser. Press a person to make the case critical: that counts three times.</p>
+          </div>
+          <div class="pb-map"></div>
+        </section>
+        <div class="codex"><div><h4>How it decides</h4><p>Every caller is a row and every ambulance a column. A cell holds the minutes, three times over for a critical case. The Hungarian method finds the cheapest set of pairs, in O(n³) time.</p><p>Leaving someone without an ambulance costs 1,000 and more, so it happens only when none is left. The longer someone has waited, the higher that cost.</p></div>
+<pre tabindex="0" aria-label="Code from EROS, match.ts"><code>const weight = c.critical ? 3 : 1;
+return [
+  ...ambulances.map((a) =&gt; {
+    const time = minutes[pairKey(c.id, a)];
+    return time === undefined
+      ? BLOCKED              // cannot go
+      : weight * time;
+  }),
+  ...cases.map((_, j) =&gt; i === j
+    ? weight * (UNSERVED + c.waited)
+    : BLOCKED),
+];</code></pre></div>
+        <h4 class="oh">The main requests</h4>
+        <table class="api"><thead><tr><th scope="col">Request</th><th scope="col">Who</th><th scope="col">The rule it must keep</th></tr></thead><tbody>
+          <tr><th scope="row">POST /cases</th><td>Patient or guest</td><td>Needs a place. The same request sent twice gives the same case</td></tr>
+          <tr><th scope="row">POST /offers/:id/accept</th><td>Driver</td><td>Within 30 seconds. If two accept, one wins and the other gets 409</td></tr>
+          <tr><th scope="row">POST /hospital-requests/:id/accept</th><td>Asked hospital</td><td>Holds a real bed, calls the doctor, sends the trolley</td></tr>
+          <tr><th scope="row">POST /cases/:id/status</th><td>Driver</td><td>Every tap has its own id, so sending it again does no harm. Undo within 6 seconds</td></tr>
+          <tr><th scope="row">POST /cases/:id/override</th><td>Control room</td><td>Refused without a written reason. Goes into the activity log</td></tr>
+          <tr><th scope="row">GET /live/:token</th><td>Family</td><td>Shows the way and the gate, never a name or a phone number</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="Decisions" id="eros-decisions">
+        <table class="picksheet">
+          <thead><tr><th scope="col">Question</th><th scope="col">Choice</th><th scope="col">Cost</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ambulance first, then a bed?</th><td>Ask both at the same moment</td><td>A held bed must be given back when a case is cancelled</td></tr>
+            <tr><th scope="row">Nearest first, or match everyone?</th><td>Match everyone who waits, critical cases count three times</td><td>Harder to explain, so every choice stores its reason</td></tr>
+            <tr><th scope="row">Build the server first?</th><td>The whole flow in the browser first, behind the contract a server will use</td><td>Until then it runs between the tabs of one browser</td></tr>
+            <tr><th scope="row">The driver loses signal?</th><td>Keep every tap on the phone and send them later, in order</td><td>The engine has to recognise repeats</td></tr>
+          </tbody>
+        </table>
+        <div class="notes duo2">
+          <div><h4>Not finished yet</h4><p>A real server and database, real maps, and several devices at once.</p></div>
+          <div><h4>Version 1, May to July 2026</h4><p>Vishwa Priyan built the first version in May, and I wrote about 70% of the final code in July: React, Express, MySQL, live updates over Socket.IO and sign-in with JSON Web Tokens. In December I started again on my own, with a new plan.</p></div>
+        </div>
+      </section>
+      <dl class="tb"><div><dt>Kind</dt><dd>My own project, December 2026</dd></div><div><dt>My part</dt><dd>All of this version: the plan, the engine and every screen</dd></div><div><dt>State</dt><dd>Working demo on made-up data, not in use</dd></div><div><dt>Code</dt><dd><a href="https://github.com/KSukant/EMERGENCY_RESPONSE_OPTIMIZATION_SYSTEM" target="_blank" rel="noopener">See the code on GitHub</a></dd></div></dl>
+    </div></div></div>
+  </article>
+
+  <article class="case c-ayur" id="ayurtrace" aria-labelledby="t-ayur">
+    <header class="stage" data-world="ayur"><h3 id="t-ayur">AyurTrace</h3></header>
+    <div class="console"><div class="wrap"><div class="co-say" data-name="AyurTrace"><p class="sum">Once herbs are dried and ground, nobody can tell one harvest from another. AyurTrace keeps the way back.</p><p class="mdo">Pick a plant. When its jar is ready, press the jar.</p>
+          <div class="mctl"><button type="button" class="btn line pick">Pick a plant</button><button type="button" class="btn line scan">Scan the last jar</button></div></div>
+        <dl class="mboard" aria-live="polite"></dl></div></div>
+    <div class="tray"><div class="wrap"><div class="tabbed folder" data-title="AyurTrace">
+      <section class="pane" data-name="Overview" id="ayur-overview">
+        <div class="ov">
+          <div class="ovp"><h4>The problem</h4><p>A 2019 review of 5,957 herbal products from 37 countries found that 27% were adulterated, which means other plants or fillers were inside. For products from India it was 31%.</p><p class="fine"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6822544/" target="_blank" rel="noopener">Ichim, Frontiers in Pharmacology, 2019</a></p></div><div class="ovs"><h4>Size of the work</h4><ul class="size"><li><b>7</b>database tables</li><li><b>15</b>API endpoints</li><li><b>3</b>tables watched by a trigger</li><li><b>3</b>roles, and a public page</li></ul></div>
+          
+        </div>
+        <h4 class="oh">Uses</h4>
+        <ul class="users"><li><b>Farmer</b>Records herb, weight, date and place. The phone fills in the position.</li><li><b>Lab</b>Adds moisture, pesticide and identity results, and each processing step.</li><li><b>Manager</b>Sees volumes, tests and feedback in one view.</li><li><b>Buyer</b>Opens the history from the pack, without a login.</li></ul>
+        <h4 class="oh">Impact</h4>
+        <table class="impact"><thead><tr><th scope="col">Moment</th><th scope="col">The simple way</th><th scope="col">With AyurTrace</th></tr></thead><tbody>
+          <tr><th scope="row">Where from?</th><td>A label you have to believe</td><td>Place, date, tests and steps behind one number</td></tr>
+          <tr><th scope="row">A changed record</th><td>Nobody can tell</td><td>The database writes down every change by itself</td></tr>
+          <tr><th scope="row">A complaint</th><td>Goes to the shop</td><td>Is tied to the batch, so the farmer sees it too</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="Screens" id="ayur-screens"><section class="viewer" id="v-ayur" aria-label="AyurTrace, one batch step by step"></section></section>
+      <section class="pane" data-name="Tech stack" id="ayur-stack">
+        <table class="stack"><thead><tr><th scope="col">Tool</th><th scope="col">Its job here</th><th scope="col">Why this one</th></tr></thead>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Screens</th></tr>
+          <tr><th scope="row">React 18, Vite, Tailwind CSS</th><td>Forms, charts and the public page</td><td>Quick to build, works on a farmer’s phone</td></tr>
+          <tr><th scope="row">html5-qrcode, qrcode</th><td>Reads and draws the code on a pack</td><td>Uses the phone’s camera, no app needed</td></tr>
+          <tr><th scope="row">Recharts, OpenStreetMap</th><td>Volumes over time, and the field on a map</td><td>Free, and no account for the buyer</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Server and data</th></tr>
+          <tr><th scope="row">Node.js, Express</th><td>15 endpoints and photo uploads</td><td>One language from the form to the server</td></tr>
+          <tr><th scope="row">JSON Web Tokens, bcrypt</th><td>Sign-in, and which role may write what</td><td>The role travels with each request</td></tr>
+          <tr><th scope="row">PostgreSQL</th><td>Seven tables and one trigger function</td><td>Triggers: the log is written even if a change does not come from the app</td></tr></tbody></table>
+      </section>
+      <section class="pane blue" data-name="High-level design" id="ayur-hld"><div class="sys" data-sys="ayur"></div></section>
+      <section class="pane graph" data-name="Low-level design" id="ayur-lld">
+        <h4 class="oh">The records, while something happens</h4>
+        <div class="recs" data-recs="ayur"></div>
+        <section class="playbox ledger" id="p-ledger" aria-labelledby="t-ledger">
+          <div class="pb-side">
+            <h4 id="t-ledger">Now try to change the past</h4>
+            <p class="pb-lead">This batch was weighed at 42.5 kg. Give it another weight, or delete it, and watch the log.</p>
+            <div class="record"></div>
+          </div>
+          <div class="paperlog"></div>
+        </section>
+        <div class="codex"><div><h4>How the log writes itself</h4><p>One function serves three tables. PostgreSQL calls it after every insert, change and delete, and it stores the whole row as JSON.</p><p>The app cannot skip it, because the app does not write it.</p></div>
+<pre tabindex="0" aria-label="Code from AyurTrace, schema.sql"><code>IF TG_OP = 'INSERT' OR TG_OP = 'UPDATE' THEN
+  row_data := row_to_json(NEW)::jsonb;
+ELSIF TG_OP = 'DELETE' THEN
+  row_data := row_to_json(OLD)::jsonb;
+END IF;
+
+INSERT INTO audit_logs
+  (table_name, record_id, action, new_data)
+VALUES
+  (TG_TABLE_NAME, rec_id, TG_OP, row_data);</code></pre></div>
+        <h4 class="oh">The main requests</h4>
+        <table class="api"><thead><tr><th scope="col">Request</th><th scope="col">Who</th><th scope="col">The rule it must keep</th></tr></thead><tbody>
+          <tr><th scope="row">POST /api/batches</th><td>Farmer or manager</td><td>Refused if the number exists or the position is impossible</td></tr>
+          <tr><th scope="row">POST /api/batches/:id/quality-test</th><td>Lab or manager</td><td>The batch must exist. Its state becomes Quality Check</td></tr>
+          <tr><th scope="row">POST /api/batches/:id/processing</th><td>Lab or manager</td><td>Packaging sets the state to Completed</td></tr>
+          <tr><th scope="row">GET /api/provenance/:id</th><td>Anyone</td><td>Builds the timeline from three tables and counts the scan</td></tr>
+          <tr><th scope="row">POST /api/provenance/:id/feedback</th><td>Anyone</td><td>One to five stars and a comment, for this batch</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="Decisions" id="ayur-decisions">
+        <table class="picksheet">
+          <thead><tr><th scope="col">Question</th><th scope="col">Choice</th><th scope="col">Cost</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Who writes the history?</th><td>The database, through triggers</td><td>The log knows the row, but not which person changed it</td></tr>
+            <tr><th scope="row">Does a buyer need an account?</th><td>No. The history is public by batch number</td><td>Nothing private may stand in it</td></tr>
+          </tbody>
+        </table>
+        <div class="notes duo2">
+          <div><h4>What it cannot promise</h4><p>A system can show that a record was changed. It cannot show that it was true when someone typed it.</p></div>
+          <div><h4>Not finished yet</h4><p>Signed QR codes, a screen for reading the log, and automated tests.</p></div>
+        </div>
+      </section>
+      <dl class="tb"><div><dt>Kind</dt><dd>My own project</dd></div><div><dt>My part</dt><dd>All of the code. Vishwa Priyan, a teammate, put it on GitHub</dd></div><div><dt>State</dt><dd>Runs from form to public page. Not in use</dd></div><div><dt>Code</dt><dd>In Vishwa Priyan’s account. <a href="https://github.com/vishwa-priyan/Ayur_Trace" target="_blank" rel="noopener">See the code on GitHub</a></dd></div></dl>
+    </div></div></div>
+  </article>
+</section>
+
+<section class="room night dark research" id="research" aria-labelledby="t-research">
+  <div class="gx" role="group" aria-label="How SFM-GNN+ finds an attack, in eight steps">
+    <div class="stage" data-world="nodes">
+      <div class="gx-title"><h2 id="t-research">Research</h2><p>SFM-GNN+ joins everything on a computer into one graph, and finds the attack in it.</p></div>
+    </div>
+    <div class="gx-side">
+      <div class="gx-pick" role="group" aria-label="Choose the traffic"><button type="button" data-flow="normal">Normal</button><button type="button" data-flow="scan">Port scan</button><button type="button" data-flow="backdoor">Backdoor</button><button type="button" data-flow="ransomware">Ransomware</button></div>
+      <div class="gx-page" aria-live="polite"><h3><span class="gx-num"></span><span class="gx-head"></span></h3><p class="gx-text"></p><div class="gx-see"></div></div>
+      <div class="gx-foot"><button type="button" class="gx-back" aria-label="Previous step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="gx-next" aria-label="Next step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><a href="#res-idea">All the details</a></div>
+    </div>
+    <div class="gx-bar"><button type="button" class="gx-play" data-k="play"><span>Play</span></button><ol class="gx-steps"><li><button type="button" data-step="1"><b>1</b>Nodes</button></li><li><button type="button" data-step="2"><b>2</b>Connect</button></li><li><button type="button" data-step="3"><b>3</b>Listen</button></li><li><button type="button" data-step="4"><b>4</b>Find</button></li><li><button type="button" data-step="5"><b>5</b>Check</button></li><li><button type="button" data-step="6"><b>6</b>Explain</button></li><li><button type="button" data-step="7"><b>7</b>Block</button></li><li><button type="button" data-step="8"><b>8</b>Learn</button></li></ol></div>
+  </div>
+  <div class="console c-res"><div class="wrap">
+    <div><p class="sum">SFM-GNN+ finds quiet attacks on a network, explains them and blocks them.</p><p class="mdo">It is a team project. The answers above come from our trained model, which runs in your browser. The flows are real examples that it names correctly, but it is not always right. The programs and files around them are made up.</p></div>
+  </div></div>
+  <div class="tray c-res"><div class="wrap"><div class="tabbed folder" data-title="SFM-GNN+">
+      <section class="pane" data-name="Overview" id="res-idea">
+        <div class="ov">
+          <div class="ovp"><h4>The problem</h4><p>An advanced persistent threat moves slowly. Someone opens an attachment, a program starts, and days later it reaches a file server. Each step looks normal alone. So SFM-GNN+ looks at programs, files, sockets and network flows together, as one graph.</p><p class="fine">Secure Federated Multimodal Graph Neural Networks for Robust Advanced Persistent Threat Detection. A team project. <a href="https://github.com/KSukant/APT-Detection" target="_blank" rel="noopener">Code on GitHub</a></p></div>
+          <div class="ovs"><h4>Size of the work</h4><ul class="size"><li><b>41</b>numbers for every flow</li><li><b>148,298</b>trained numbers in the model</li><li><b>10</b>answers, nine of them attacks</li><li><b>3</b>sites that learn together</li></ul></div>
+        </div>
+        <h4 class="oh">Uses</h4>
+        <ul class="users"><li><b>Security analyst</b>Gets an alarm with its reasons, and a rule that is ready to use.</li><li><b>Network team</b>The switch drops the attacker, and one press releases the block again.</li><li><b>Company with several sites</b>One model for all of them, and no site hands over its data.</li></ul>
+        <h4 class="oh">What it changes</h4>
+        <table class="impact"><thead><tr><th scope="col">Moment</th><th scope="col">The simple way</th><th scope="col">With SFM-GNN+</th></tr></thead><tbody>
+          <tr><th scope="row">Looking</th><td>Each connection alone</td><td>Connection, program, file and socket in one graph</td></tr>
+          <tr><th scope="row">A sure but wrong alarm</th><td>Lands on the analyst’s desk</td><td>Is compared once more with normal traffic</td></tr>
+          <tr><th scope="row">Explaining</th><td>One score</td><td>The four numbers that moved the answer</td></tr>
+          <tr><th scope="row">Reacting</th><td>Someone writes a rule by hand</td><td>The rule is written together with the alarm</td></tr>
+          <tr><th scope="row">Learning from others</th><td>Hand over the logs</td><td>Hand over locked weights only</td></tr>
+        </tbody></table>
+      </section>
+      <section class="pane" data-name="How it works" id="res-steps">
+        <p class="paneln">The twelve parts of the project, one after the other, with the file in which each part lives.</p>
+        <h4 class="oh">Collect and connect</h4><ol class="twelve"><li id="res-s1"><h5>Live traffic</h5><p>The sniffer reads every open connection on a computer, and the program behind it. Each one becomes 41 numbers: ports, bytes, packets, flags and timing. For training, the numbers come from NF-ToN-IoT-V2, 13.1 million flows with labels.</p><code>src/realtime/live_sniffer.py</code></li><li id="res-s2"><h5>Host logs</h5><p>Audit logs of a whole computer, from the DARPA CADETS data, add processes, files and sockets and what happened between them. If no log is there, a stand-in computer is used.</p><code>src/data/cadets_parser.py</code></li><li id="res-s3"><h5>One graph</h5><p>Process, file, socket and flow become four kinds of points. A process opens a file, a process connects a socket, a socket sends a flow. Each link also runs backwards.</p><code>src/data/graph_builder.py</code></li><li id="res-s4"><h5>Graph network</h5><p>Two layers of graph attention with four heads each. Every kind of link has its own weights, so a file is heard in another way than a socket. 148,298 trained numbers in all.</p><code>src/models/hetero_gat.py</code></li></ol>
+        <h4 class="oh">Decide and act</h4><ol class="twelve" start="5"><li id="res-s5"><h5>Ten answers</h5><p>The last layer turns 64 numbers into ten answers: normal traffic, or one of nine kinds of attack, each with its certainty.</p><code>src/models/hetero_gat.py</code></li><li id="res-s6"><h5>Second check</h5><p>A model can be sure and still be wrong. So the 64 numbers are compared with the centre of every known kind. Close to normal traffic means false alarm. Far from everything and not sure means: only write it into the log.</p><code>src/models/penultimate_verifier.py</code></li><li id="res-s7"><h5>Reasons</h5><p>For an alarm, each of the 41 numbers is multiplied by how strongly it moves the answer. The four strongest are shown.</p><code>src/explainability/xai_explainer.py</code></li><li id="res-s8"><h5>Block rule</h5><p>An OpenFlow rule with the highest priority drops everything from this address to this port. It can go to Open vSwitch or to a controller. Without a switch, it is kept in a table.</p><code>src/remediation/sdn_controller.py</code></li></ol>
+        <h4 class="oh">Learn together</h4><ol class="twelve" start="9"><li id="res-s9"><h5>Three sites</h5><p>Head office, cloud and a branch with small devices keep their own data. Only changed weights leave a site. Today, the training at the sites is simulated with small random changes.</p><code>src/federated/client_node.py</code></li><li id="res-s10"><h5>Secret numbers</h5><p>Each pair of sites agrees on a secret with a Diffie-Hellman exchange. One site adds the mask that grows out of it, the other subtracts it.</p><code>src/federated/secagg.py</code></li><li id="res-s11"><h5>Proof check</h5><p>Each site states how large its update is and seals it with a hash. The server refuses anything above 15. Today it has to trust that statement. A real zero-knowledge proof is still to come.</p><code>src/federated/zk_verifier.py</code></li><li id="res-s12"><h5>Blind server</h5><p>The server adds up updates that it cannot read. The masks cancel out, and only the average is left.</p><code>src/federated/server_node.py</code></li></ol>
+      </section>
+      <section class="pane" data-name="Try the model" id="res-try">
+        <div class="lab" aria-label="Try the model"><p class="paneln">This is our trained model. It runs here, in your browser. Choose a flow and read what it says.</p></div>
+      </section>
+      <section class="pane" data-name="Screens" id="res-screens"><section class="viewer" id="v-res" aria-label="The dashboard of SFM-GNN+, step by step"></section></section>
+      <section class="pane" data-name="Learn together" id="res-together">
+    <div class="secret" aria-labelledby="t-secret">
+      <div class="sc-side">
+        <h3 id="t-secret">Learn together, show nothing</h3>
+        <p>Three sites want one better model, but no site wants to show what it learned. So each pair agrees on a secret number. One adds it and the other takes it away.</p>
+        <p>Move the sliders. The server only sees numbers that make no sense, and still gets the right sum.</p>
+        <button type="button" class="btn line fresh2">New secret numbers</button>
+      </div>
+      <div class="sums"></div>
+    </div>
+      </section>
+      <section class="pane" data-name="Tech stack" id="res-stack">
+        <table class="stack"><thead><tr><th scope="col">Tool</th><th scope="col">Its job here</th><th scope="col">Why this one</th></tr></thead>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Model and data</th></tr>
+          <tr><th scope="row">PyTorch</th><td>The graph network, its training and the slopes for the reasons</td><td>The attention for each kind of link is written by hand, without a graph library</td></tr>
+          <tr><th scope="row">scikit-learn, NumPy</th><td>Brings the 41 numbers to one scale</td><td>The same scale is saved and used again for live traffic</td></tr>
+          <tr><th scope="row">pandas, PyArrow</th><td>Reads 13.1 million flows</td><td>Parquet is read piece by piece, so the memory of a laptop is enough</td></tr>
+          <tr><th scope="row">CUDA</th><td>Training on an RTX 3050 laptop</td><td>About 3.28 million flows, a quarter of the data</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Live system</th></tr>
+          <tr><th scope="row">psutil</th><td>Open connections and the program behind each</td><td>Works on a normal Windows computer, no extra driver</td></tr>
+          <tr><th scope="row">FastAPI, WebSocket</th><td>Sends each answer to the dashboard at once</td><td>The page does not have to ask again and again</td></tr>
+          <tr><th scope="row">JavaScript, Canvas</th><td>The dashboard and its live graph</td><td>No framework to load</td></tr></tbody>
+          <tbody><tr class="grp"><th colspan="3" scope="colgroup">Network and trust</th></tr>
+          <tr><th scope="row">OpenFlow 1.3</th><td>The rule that drops an attacker</td><td>Understood by Open vSwitch and by controllers such as Ryu and ONOS</td></tr>
+          <tr><th scope="row">Diffie-Hellman, SHA-256</th><td>Secrets between two sites, and sealed update sizes</td><td>Two sites agree on a secret without ever sending it</td></tr></tbody></table>
+      </section>
+      <section class="pane blue" data-name="High-level design" id="res-hld"><div class="sys" data-sys="res"></div></section>
+      <section class="pane" data-name="Low-level design" id="res-lld">
+        <h4 class="oh">The four kinds of points</h4>
+        <table class="stack lld"><thead><tr><th scope="col">Point</th><th scope="col">Numbers</th><th scope="col">What they say</th></tr></thead><tbody>
+          <tr><th scope="row">process</th><td>16</td><td>Its id, the length of its command and a fingerprint of the command</td></tr>
+          <tr><th scope="row">file</th><td>8</td><td>What it is: a file, a folder, a device or a socket</td></tr>
+          <tr><th scope="row">socket</th><td>8</td><td>Both ports, and whether they are well-known ones</td></tr>
+          <tr><th scope="row">flow</th><td>41</td><td>The NetFlow numbers, brought to one scale</td></tr></tbody></table>
+        <h4 class="oh">The model, layer by layer</h4>
+        <table class="stack lld"><thead><tr><th scope="col">Layer</th><th scope="col">Trained numbers</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Four entrances</th><td>9,216</td><td>Bring 16, 8, 8 and 41 numbers to 64 for every point</td></tr><tr><th scope="row">Attention, layer 1</th><td>67,072</td><td>Six kinds of links, four heads each, then a sum with the point itself</td></tr><tr><th scope="row">Attention, layer 2</th><td>67,072</td><td>The same again, so news travels two links far</td></tr><tr><th scope="row">Last layer</th><td>4,288</td><td>64 numbers that describe the flow. The second check reads them</td></tr><tr><th scope="row">Answer</th><td>650</td><td>64 numbers become ten</td></tr><tr class="sumrow"><th scope="row">Together</th><td>148,298</td><td>Trained in batches, on an RTX 3050 laptop</td></tr></tbody></table>
+        <h4 class="oh">The rule of the second check</h4>
+        <pre class="codep"><code>dT  distance to the answered attack
+dB  distance to normal traffic
+
+an attack, but close to normal traffic
+  dB &lt; 0.9 dT  and  dB ≤ radius of normal
+  → false alarm, nothing is blocked
+
+an attack, but far away and not sure
+  dT &gt; 1.5 radius  and  certainty &lt; 75%
+  → only written into the log
+
+any other attack
+  → confirmed, and blocked</code></pre>
+      </section>
+      <section class="pane" data-name="State and next" id="res-open">
+    <div class="asks">
+      <h3>What works, what is simplified, what comes next</h3>
+      <div class="state3">
+        <div><h4>Works in the code</h4><ul><li>Traffic and logs become one graph</li><li>The trained model, its second check and its reasons</li><li>The rule for the switch, and the dashboard</li><li>Secret numbers that cancel out</li></ul></div>
+        <div><h4>Simplified today</h4><ul><li>The size of an update is stated and sealed with a hash, not yet proved with zero knowledge</li><li>Training at the three sites is simulated on one computer</li><li>Flow and socket are matched by order, not yet by address</li></ul></div>
+        <div><h4>Next</h4><ul><li>When one site is refused, take its masks out of the sum</li><li>Better examples for rare attacks, which still get mixed up</li><li>Time in the graph, for attacks that last for months</li></ul></div>
+      </div>
+    </div>
+      </section>
+  </div></div></div>
+</section>
+
+
+<section class="room day awards" id="achievements" aria-labelledby="t-awards">
+  <div class="wrap lobby short"><h2 class="sign" id="t-awards"><img src="img/t-awards.webp" alt="Achievements" width="1186" height="144"></h2><p class="lead">Take something from the shelf. The medal swings when you push it.</p></div>
+  <div class="stage" data-world="shelf" role="img" aria-label="A shelf with a bronze medal, a star, a rocket, a bulb and three books. Each one stands for a line in the list below."></div>
+  <div class="ledge"><div class="wrap">
+    <ol class="results">
+      <li data-thing="0"><h3>Third Prize, IBM Datathon, Chennai Region</h3><p><button type="button" class="turnit">Turn the medal round</button></p></li>
+      <li data-thing="1"><h3>Finalist</h3><p>ITECH SUMMIT, YUKTAAH 2026</p></li>
+      <li data-thing="2"><h3>Round 2</h3><p>Smart India Hackathon 2025</p></li>
+      <li data-thing="3"><h3>Took part</h3><p>ITECH IDEATHON 25 and ITECH IDEATHON 26</p></li>
+      <li data-thing="4"><h3>Three certificates</h3><p>Cybersecurity, NIT Trichy and REMARK Skill. Industry 4.0 and Industrial Internet of Things, NPTEL. Web Development, Udemy.</p></li>
+    </ol>
+    <div class="edu"><h3>Education</h3><ul><li><b>B.E. Computer Science and Engineering</b><span>PSG Institute of Technology and Applied Research, 2024 to 2028. CGPA 8.10</span></li><li><b>Class 12</b><span>Chinmaya Vidyalaya, West Kochi, 2024. 95.2%</span></li><li><b>Class 10</b><span>Auxilium English Medium ICSE School, Kochi, 2022. 95.2%</span></li></ul></div>
+  </div></div>
+</section>
+<section class="room hall roles" id="roles" aria-labelledby="t-roles">
+  <div class="peg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="tellme"><h2 class="sign" id="t-roles"><img src="img/t-roles.webp" alt="Roles and responsibility" width="1594" height="145"></h2>
+      <ol class="yrs">
+        <li data-k="0"><h3>Social Media Member, Google Developer Group on Campus</h3><p class="when">Third year, now</p><p>Made the PromptWars winner poster and its caption, and the poster for the Google Cloud “Learn with Communities” session.</p></li>
+        <li data-k="1"><h3>IV Coordinator</h3><p class="when">Second year</p><p>Coordinated the industrial visit.</p></li>
+      </ol></div>
+    <div class="badges" aria-hidden="true"></div>
+  </div>
+</section>
+<section class="room day contact" id="contact" aria-labelledby="t-contact">
+  <div class="wrap lobby short"><h2 id="t-contact">Write to me</h2><p class="lead">Press the letter box and my address is copied for you.</p></div>
+  <div class="stage" data-world="post" role="img" aria-label="The blue desk again, with a red letter box, an envelope and a sheet of paper."></div>
+  <div class="face2"><div class="wrap">
+    <p class="mail"><a href="mailto:ksukant6555@gmail.com"><img src="img/t-mail.webp" alt="ksukant6555@gmail.com" width="1708" height="146"></a></p>
+    <div class="bye"><button type="button" class="btn solid copy">Copy the address</button>
+    <ul><li><a href="https://github.com/KSukant" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://linkedin.com/in/sukant-k" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://leetcode.com/u/SukantK/" target="_blank" rel="noopener">LeetCode</a></li><li><a href="#top">Back to the top</a></li></ul>
+    <p class="end">Sukant K, Coimbatore</p></div></div></div>
+</section>
+</main>
+<div id="table" aria-hidden="true"></div>
+<dialog class="zoom" aria-label="Larger screen"><form method="dialog"><button class="btn line" value="close">Close</button></form><figure><img alt=""><figcaption></figcaption></figure><div class="zc"><button type="button" class="btn line zp">Previous step</button><button type="button" class="btn line zn">Next step</button></div></dialog>
+<noscript><p class="nojs">The parts you can play with need JavaScript. Everything else on this page can be read without it.</p></noscript>
+<script src="js/site.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/intern.js"></script>
+<script src="js/tester.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/fest.js"></script>
+<script src="js/viewer.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/flows.js"></script>
+<script src="js/city.js"></script>
+<script src="js/drive.js"></script>
+<script src="js/ledger.js"></script>
+<script src="js/system.js"></script>
+<script src="js/records.js"></script>
+<script src="js/design.js"></script>
+<script src="js/try.js"></script>
+<script src="js/graph.js"></script>
+<script src="js/secret.js"></script>
+<script src="js/roles.js"></script>
+<script src="js/models.js"></script>
+</body>
+</html>
